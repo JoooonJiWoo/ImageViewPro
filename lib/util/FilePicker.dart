@@ -28,6 +28,3 @@ Future<String> pickDirectory() async {
   return selectedDirectory.toString();
 }
 
-
-// 이거 내가 함수로 따로 만들어놨었네ㅋㅋㅋ
-// 에라이 멍청한놈ㅋㅋㅋㅋ 등신ㅋㅋ
